@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Test artifacts
+allure-results/
+reports/
+logs/
+playwright-report/
+test-results/
+
+# Secrets
+.env.local
+
+# IDE
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local tool state
+.claude/settings.local.json
+.playwright-mcp/
+.github/modernize/
+.pytest_cache/

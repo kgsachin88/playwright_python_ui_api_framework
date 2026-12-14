@@ -1,0 +1,25 @@
+# Browser automation
+playwright>=1.49.0
+pytest-playwright>=0.6.2
+
+# Test runner
+pytest>=8.3.0
+
+# Reporting
+allure-pytest>=2.13.5
+pytest-html>=4.1.1
+
+# Parallel execution
+pytest-xdist>=3.6.0
+
+# Configuration
+python-dotenv>=1.0.1
+
+# Logging
+loguru>=0.7.2
+
+# Test data
+faker>=33.0.0
+
+# HTTP client
+requests>=2.32.3
